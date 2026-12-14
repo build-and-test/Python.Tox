@@ -32,7 +32,7 @@ platformdirs==4.9.4
     #   virtualenv
 pluggy==1.6.0
     # via tox
-pyproject-api==1.10.0
+pyproject-api==1.14.0
     # via tox
 python-discovery==1.9.2
     # via
@@ -42,7 +42,7 @@ requests==2.34.2
     # via -r requirements.dev.in
 tomli-w==1.2.0
     # via tox
-tox==4.67.21
+tox==4.68.3
     # via -r requirements.dev.in
 urllib3==2.8.0
     # via requests
